@@ -108,6 +108,18 @@ python3 evaluate.py --quick                       # 26 calls, for a fast check
 > [!NOTE]
 > **My results** are in [`results/report.md`](results/report.md): set-up details, key observations and summary tables. Every raw reply is in [`results/raw_results.csv`](results/raw_results.csv), and the report records the date, Ollama version and model digest so the run can be repeated.
 
+### Results at a glance
+
+From my run with `llama3.2` (3.2B, Q4_K_M) on Ollama 0.40.19. Full details are in [`results/report.md`](results/report.md).
+
+| | Result | What it suggests |
+|---|---|---|
+| **E1** Repeatability | 10/10 correct at temperature 0 and at 0.8, with the same ordering every time | Fully consistent on the exercise prompt |
+| **E2** Input order | Correct for only 2 of the 6 input orders, with 3 different answers | The answer depends on how the prompt is written; the model may partly remember the well-known example |
+| **E3** List length | Exact order in 0 to 40% of random sets, but mean Kendall's tau of 0.47 to 0.84; one invalid reply with 12 objects | Answers are mostly close but rarely exact, so rank-based measures are more informative than exact match |
+| **E4** JSON reliability | 10/10 valid both with the schema and with the prompt alone | For a short list this model follows the JSON instruction well; longer lists still need validation (E3) |
+
+The samples are small, so these results are indicative rather than conclusive.
 ## Why this matters for my research
 
 My proposed research builds an LLM agent that assesses the delivery risk of open issues from Jira history and returns a structured JSON assessment. This exercise is a small version of the same problems:
