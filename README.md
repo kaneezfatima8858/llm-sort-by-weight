@@ -28,7 +28,7 @@ One correct answer does not show that an LLM-based program is reliable, so `eval
 | **Validation and retries** | Every reply is parsed and checked; an invalid reply is asked again |
 | **Reliability evaluation** | Four experiments, 66 model calls, a Markdown report and a CSV of every raw reply |
 | **No dependencies** | Python standard library only, so there is nothing to `pip install` |
-| **Tested** | 31 tests, run automatically on GitHub on Python 3.9 to 3.13 |
+| **Tested** | 31 tests, run automatically on GitHub on Python 3.11 to 3.14 |
 
 ## Quick start
 
@@ -144,7 +144,7 @@ llm-sort-by-weight/
 python3 -m unittest -v
 ```
 
-The 31 tests run **without Ollama**. Unit tests replace the LLM call with fixed replies (valid, invalid, wrongly ordered, duplicated), and integration tests run the real HTTP code against a small fake Ollama server. GitHub Actions runs them on every push, on Python 3.9 to 3.13.
+The 31 tests run **without Ollama**. Unit tests replace the LLM call with fixed replies (valid, invalid, wrongly ordered, duplicated), and integration tests run the real HTTP code against a small fake Ollama server. GitHub Actions runs them on every push, on Python 3.11 to 3.14 (they also pass on 3.9 and 3.10).
 
 <details>
 <summary><b>Setup from scratch</b></summary>
