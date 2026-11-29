@@ -1,0 +1,22 @@
+{
+  "description": "Reference weights used by evaluate.py. Values are typical weights in grams. The benchmark items are chosen so that each one is at least about 2.5 times heavier than the one before, which keeps the correct order unambiguous.",
+  "exercise_items": {
+    "paperclip": 1,
+    "pencil": 7,
+    "book": 500
+  },
+  "benchmark_items": {
+    "grain of rice": 0.03,
+    "paperclip": 1,
+    "pencil": 7,
+    "AA battery": 23,
+    "apple": 180,
+    "1 kg bag of sugar": 1000,
+    "bowling ball": 7000,
+    "adult human": 70000,
+    "grand piano": 400000,
+    "car": 1400000,
+    "African elephant": 6000000,
+    "blue whale": 150000000
+  }
+}
